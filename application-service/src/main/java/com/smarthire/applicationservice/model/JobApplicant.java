@@ -17,7 +17,7 @@ public class JobApplicant {
     int id;
     String candidateName;
     String candidateEmail;
-    int jobId;
+    Long jobId;
     String resumeText;
     int status;
     Date appliedAt;

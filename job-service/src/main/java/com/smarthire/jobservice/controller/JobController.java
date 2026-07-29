@@ -26,13 +26,19 @@ public class JobController {
     }
 
     @PostMapping
-    public ResponseEntity<Job> createJob(@RequestBody Job job) {
-        return ResponseEntity.ok(jobService.createJob(job));
+    public ResponseEntity<Job> createJob(@RequestBody Job job, @RequestHeader("Idempotency-key") String idempotencyKey) {
+        return ResponseEntity.ok(jobService.createJob(job, idempotencyKey));
     }
 
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> deleteJob(@PathVariable Long id) {
         jobService.deleteJob(id);
         return ResponseEntity.noContent().build();
+    }
+
+    @GetMapping("/{jobId}/exists")
+    public ResponseEntity<Boolean> doesJobExist(@PathVariable Long jobId) {
+        boolean exists = jobService.existsById(jobId);
+        return ResponseEntity.ok(exists);
     }
 }

@@ -3,31 +3,25 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="71002393-0d7f-43a3-9691-62092642f6c0" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/controller/ApplicationController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/controller/AuthController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/entity/User.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/model/JobApplicant.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/repository/ApplicationRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/repository/UserRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/service/ApplicationService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/service/ApplicationServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/service/UserService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/eureka-server/Dockerfile" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/job-service/Dockerfile" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/config/RedisConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/controller/BatchController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/controller/JobController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/model/Job.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/repository/JobRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/service/BatchApplicationProcessor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/service/JobService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notification-service/src/main/java/com/smarthire/notificationservice/NotificationServiceApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notification-service/src/main/java/com/smarthire/notificationservice/configuration/NotificationAutoConfiguration.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notification-service/src/main/java/com/smarthire/notificationservice/service/DefaultNotificationService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/notification-service/src/main/java/com/smarthire/notificationservice/service/NotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/client/JobServiceClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-gateway/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/api-gateway/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/application-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/application-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/ApplicationServiceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/ApplicationServiceApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/model/JobApplicant.java" beforeDir="false" afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/model/JobApplicant.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/service/ApplicationServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/application-service/src/main/java/com/smarthire/applicationservice/service/ApplicationServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/job-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/controller/JobController.java" beforeDir="false" afterPath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/controller/JobController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/service/JobService.java" beforeDir="false" afterPath="$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/service/JobService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notification-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/notification-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -59,14 +53,27 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Interface" />
+        <option value="package-info" />
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;rohithkoteval&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/rohithkoteval/smarthire-backend.git&quot;,
+    &quot;accountId&quot;: &quot;d1be0052-d249-494e-bdd2-b71516fddb44&quot;
+  }
+}</component>
   <component name="KubernetesApiPersistence">{}</component>
   <component name="KubernetesApiProvider">{
   &quot;isMigrated&quot;: true
@@ -81,6 +88,68 @@
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0683933563287962" />
+      <entry key="MS500" value="1.5847938320259738" />
+      <entry key="S2" value="1.8744816404904836" />
+      <entry key="S5" value="1.9479982669234617" />
+      <entry key="S10" value="1.9965700976519778" />
+      <entry key="S30" value="2.6284022752811493" />
+      <entry key="S60" value="3.7393828937749403" />
+      <entry key="M2" value="5.295420219152574" />
+      <entry key="M5" value="7.631313176867032" />
+      <entry key="M10" value="9.649983605735859" />
+      <entry key="M15" value="10.871477000738988" />
+      <entry key="M30" value="13.064301531030521" />
+      <entry key="H1" value="15.58843178925799" />
+      <entry key="H2" value="18.236437236033595" />
+      <entry key="H4" value="23.887854895514195" />
+      <entry key="D1" value="63.752803814893994" />
+      <entry key="W1" value="84.65167106618148" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.098837844155423E-195" />
+      <entry key="MS500" value="1.0190476292220146E-39" />
+      <entry key="S2" value="1.903258271426736E-10" />
+      <entry key="S5" value="1.74281692309447E-4" />
+      <entry key="S10" value="0.021557449482654804" />
+      <entry key="S30" value="0.764998447529391" />
+      <entry key="S60" value="2.2598084225723722" />
+      <entry key="M2" value="4.448052901918687" />
+      <entry key="M5" value="7.373772203065974" />
+      <entry key="M10" value="8.94209074355161" />
+      <entry key="M15" value="9.572705395602975" />
+      <entry key="M30" value="10.372442491576699" />
+      <entry key="H1" value="11.11359371793458" />
+      <entry key="H2" value="12.02002671931956" />
+      <entry key="H4" value="15.770515490257312" />
+      <entry key="D1" value="47.548138972553794" />
+      <entry key="W1" value="64.47380191283641" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.06839335948316833" />
+      <entry key="MS500" value="0.6047364690389261" />
+      <entry key="S2" value="1.2502720099564895" />
+      <entry key="S5" value="1.6241266280359006" />
+      <entry key="S10" value="1.8344704524321027" />
+      <entry key="S30" value="3.2602482377334323" />
+      <entry key="S60" value="5.867693448520852" />
+      <entry key="M2" value="9.633595669198943" />
+      <entry key="M5" value="14.937478291687963" />
+      <entry key="M10" value="18.550910848215775" />
+      <entry key="M15" value="20.41436281846876" />
+      <entry key="M30" value="23.419857561527454" />
+      <entry key="H1" value="26.692378062451326" />
+      <entry key="H2" value="30.250966154107168" />
+      <entry key="H4" value="39.654869441267046" />
+      <entry key="D1" value="111.2994684892403" />
+      <entry key="W1" value="149.12519565275034" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
@@ -105,7 +174,7 @@
         <option name="model">
           <model>
             <option name="modelType" value="builtin_id" />
-            <option name="modelValue" value="gpt-5-mini" />
+            <option name="modelValue" value="auto" />
           </model>
         </option>
         <option name="targetType" value="LOCAL" />
@@ -116,48 +185,51 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.ThreadDemo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ThreadDemoFixed2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.test.executor&quot;: &quot;Run&quot;,
-    &quot;Application.twoSum.executor&quot;: &quot;Run&quot;,
-    &quot;Gradle.Build eureka-server.executor&quot;: &quot;Run&quot;,
-    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Spring Boot.ApiGatewayApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.ApplicationServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.EurekaServerApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.JobServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.NotificationServiceApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.SmarthireBackendApplication.executor&quot;: &quot;Run&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/rohithkoteval/Documents/code-playground/demo/smartHire/smarthire-backend&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
-    &quot;settings.editor.splitter.proportion&quot;: &quot;0.2016529&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.JobServiceApplication.executor": "Run",
+    "Application.ThreadDemo.executor": "Run",
+    "Application.ThreadDemoFixed2.executor": "Run",
+    "Application.main.executor": "Run",
+    "Application.test.executor": "Run",
+    "Application.twoSum.executor": "Run",
+    "Gradle.Build eureka-server.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.ApiGatewayApplication.executor": "Run",
+    "Spring Boot.ApplicationServiceApplication.executor": "Run",
+    "Spring Boot.EurekaServerApplication.executor": "Run",
+    "Spring Boot.JobServiceApplication.executor": "Run",
+    "Spring Boot.NotificationServiceApplication.executor": "Run",
+    "Spring Boot.SmarthireBackendApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/rohithkoteval/Documents/code-playground/demo/smartHire/smarthire-backend",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices",
+    "settings.editor.splitter.proportion": "0.2016529",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="ReactorSettings">
     <option name="notificationShown" value="true" />
   </component>
@@ -178,7 +250,7 @@
               <entry key="ApiGatewayApplication" value="STOPPED" />
               <entry key="ApplicationServiceApplication" value="STOPPED" />
               <entry key="EurekaServerApplication" value="STOPPED" />
-              <entry key="JobServiceApplication" value="STOPPED" />
+              <entry key="JobServiceApplication" value="FAILED" />
               <entry key="NotificationServiceApplication" value="STOPPED" />
             </map>
           </value>
@@ -186,22 +258,9 @@
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.ApplicationServiceApplication">
+  <component name="RunManager" selected="Spring Boot.JobServiceApplication">
     <configuration name="ThreadDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.smarthire.jobservice.Thread.ThreadDemo" />
-      <module name="job-service" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.smarthire.jobservice.Thread.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="ThreadDemoFixed" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.smarthire.jobservice.Thread.ThreadDemoFixed" />
       <module name="job-service" />
       <extension name="coverage">
         <pattern>
@@ -275,7 +334,11 @@
     </configuration>
     <configuration name="JobServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="job-service" />
+      <selectedOptions>
+        <option name="spring.boot.profiles" visible="false" />
+      </selectedOptions>
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.smarthire.jobservice.JobServiceApplication" />
+      <option name="VM_PARAMETERS" value="-Dserver.port=8096" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -287,6 +350,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration default="true" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <envs>
+        <env name="-Dserver.port" value="8096" />
+      </envs>
+      <module name="job-service" />
+      <selectedOptions>
+        <option name="spring.boot.profiles" visible="false" />
+      </selectedOptions>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.smarthire.jobservice.JobServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration default="true" type="docker-deploy" factoryName="dockerfile" temporary="true">
       <deployment type="dockerfile">
         <settings />
@@ -294,32 +370,30 @@
       <method v="2" />
     </configuration>
     <list>
-      <item itemvalue="Application.ThreadDemoFixed" />
       <item itemvalue="Application.twoSum" />
       <item itemvalue="Application.ThreadDemo" />
       <item itemvalue="Application.ThreadDemoFixed2" />
       <item itemvalue="Application.test" />
+      <item itemvalue="Spring Boot.JobServiceApplication" />
       <item itemvalue="Spring Boot.ApiGatewayApplication" />
       <item itemvalue="Spring Boot.ApplicationServiceApplication" />
       <item itemvalue="Spring Boot.EurekaServerApplication" />
-      <item itemvalue="Spring Boot.JobServiceApplication" />
       <item itemvalue="Spring Boot.NotificationServiceApplication" />
     </list>
     <recent_temporary>
       <list>
         <item itemvalue="Application.twoSum" />
-        <item itemvalue="Application.ThreadDemoFixed2" />
-        <item itemvalue="Application.ThreadDemoFixed2" />
-        <item itemvalue="Application.ThreadDemo" />
         <item itemvalue="Application.test" />
+        <item itemvalue="Application.ThreadDemo" />
+        <item itemvalue="Application.ThreadDemoFixed2" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
+        <option value="bundled-jdk-30f59d01ecdd-63390994e64e-intellij.indexing.shared.core-IU-262.8665.337" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.8665.337" />
       </set>
     </attachedChunks>
   </component>
@@ -348,6 +422,17 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
@@ -365,10 +450,11 @@
           <line>7</line>
           <option name="timeStamp" value="3" />
         </line-breakpoint>
-        <breakpoint enabled="true" type="java-exception">
-          <properties class="java.lang.RuntimeException" package="java.lang" />
-          <option name="timeStamp" value="4" />
-        </breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/job-service/src/main/java/com/smarthire/jobservice/service/JobService.java</url>
+          <line>91</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>
